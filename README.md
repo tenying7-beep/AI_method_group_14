@@ -1,11 +1,13 @@
 # AI_method_group_14
-# EDA and Data Engineering: Film re-release
+# EDA and Data Engineering: Film re-release case
 **AI Methods for Business, AUAS 2025-26**
 *Based on Tutorial 0 (EDA and Data Engineering), applied to four film datasets*
 
 ## Business case
 
-A film studio wants to know what makes a film successful. We answer four sub-questions:
+Film distributors want to re-release older films but have limited marketing budgets and cannot rely on scores alone to predict revenue. Using machine learning on Metacritic reviews, film characteristics and box-office data, we aim to predict revenue and audience/critic preferences to help distributors select films with better commercial potential, with features selected through EDA and feature selection.
+
+### What we are predicting
 
 | SQ | Target | Type | Business question |
 |---|---|---|---|
