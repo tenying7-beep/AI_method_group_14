@@ -1,0 +1,17 @@
+[load] rows=30612, columns=16
+[columns] dropped completely empty columns: ['Unnamed: 8']
+[keys] url is unique. 61 rows share title+year with another row: these are DIFFERENT films (country tags in the url), so nothing is dropped.
+[title] 17 missing or Excel-damaged (date) titles rebuilt from the url slug (flag: title_from_url)
+[title] repaired broken text encoding in 2636 titles
+[title] 100 titles are still garbled (flag: title_garbled). Left as is. They will not match Metacritic.
+[title] 64 titles look cut off (flag: title_truncated)
+[date] full date parsed for 30567 rows; month only for 15; canceled releases flagged: 13
+[numbers] worldwide = international + domestic holds for all rows: mismatches = 0
+[numbers] runtime > 400 min set to NaN in 7 rows (values: [480, 760, 770, 803, 980, 983, 2020])
+[numbers] budget < 10,000 USD flagged (kept): 5 rows
+[missing] money/theatre columns are NOT imputed. has_<column> flags added.
+[missing] genre: 1704 missing values labelled 'Unknown'
+[missing] creative_type: 3945 missing values labelled 'Unknown'
+[missing] keywords: 18095 missing, left as NaN
+[join check] Metacritic films: 11364. matched to exactly 1 sales row: 8330; to 2 or more sales rows (ambiguous): 14; no match: 3020
+[save] sales_clean.csv: rows=30612, columns=31

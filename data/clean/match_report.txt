@@ -1,0 +1,23 @@
+[load] sales rows=30612, Metacritic films=11364
+[duplicates] Metacritic rows sharing title+year: 6; sales rows sharing title+year: 71
+[match] title+year, unique: 8328 films
+[match] title+year, ambiguous but resolved by runtime (<= 5 min): 10 films
+[match] year +-1 and runtime within 5 min: 372 films (flag: match_method)
+[match] total matched: 8710 of 11364 Metacritic films
+[check] films with a same-year title candidate but no accepted match (ambiguous or runtime mismatch): 6
+[check] Metacritic films with no match at all: 2654
+[validate] unique title+year matches with both runtimes known: 6524; runtime differs by more than 10 min: 195 (kept, flagged by runtime_diff)
+[save] sales_matched.csv: rows=30612, with metacritic_url=8710
+[save] sales_for_merge.csv: rows=8710 (matched films only, key column: url)
+
+[coverage] matched films: 8710
+[coverage] worldwide_box_office: 5616 films have a value
+[coverage] domestic_box_office: 7361 films have a value
+[coverage] international_box_office: 5616 films have a value
+[coverage] opening_weekend: 7059 films have a value
+[coverage] theatre_count: 7074 films have a value
+[coverage] production_budget: 3725 films have a value
+[coverage] worldwide > 0: 5616; domestic > 0: 7361
+[coverage] matched films with worldwide revenue AND a user score: 5327
+[coverage] matched films with worldwide revenue but NO user score: 289
+[distribution] worldwide revenue (USD): median=13,294,736; mean=78,397,038; max=2,845,899,541; skew=5.1  -> a log transform of the target is advisable
