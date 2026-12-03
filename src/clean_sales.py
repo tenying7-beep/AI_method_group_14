@@ -4,7 +4,7 @@
 # Follows: data-cleaning-rules.md (group rules)
 # Author of this file: Paulius (task: clean sales.xlsx)
 # AI USE (required by the module guide): this script was drafted with
-# Claude (LLM). Reviewed/adapted by: ______ (fill in your name).
+# Claude (LLM). Reviewed/adapted by: Paulius.
 #
 # What this script does:
 #   - reads the RAW file and never changes it

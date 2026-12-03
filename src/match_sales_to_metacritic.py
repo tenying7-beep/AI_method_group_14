@@ -5,7 +5,7 @@
 #          (merge on the Metacritic url, Metaclean is the master table).
 # Author of this file: Paulius (task: clean and match sales.xlsx)
 # AI USE (required by the module guide): this script was drafted with
-# Claude (LLM). Reviewed/adapted by: ______ (fill in your name).
+# Claude (LLM). Reviewed/adapted by: Paulius.
 #
 # Steps (Caner's plan of 1 Dec):
 #   1. standardise titles (same ascii_key as clean_sales.py)
