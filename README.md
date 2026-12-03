@@ -1,7 +1,7 @@
 # AI_method_group_14
 # EDA and Data Engineering: Film re-release case
 **AI Methods for Business, AUAS 2025-26**
-*Based on Tutorial 0 (EDA and Data Engineering), applied to four film datasets*
+
 
 ## Business case
 
