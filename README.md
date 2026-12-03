@@ -26,4 +26,4 @@ Features are not chosen in advance: the selection follows from this EDA.
 | SQ1 | `box_office_revenue` | Regression | How much revenue will this film earn? |
 | SQ2 | `user_score` | Regression (0-10) | How much will audiences like this film? |
 | SQ3 | `liked_by_both` | Binary classification | Will both critics (Metascore ≥ 61) and users (user score ≥ 6.1) like this film? |
-| SQ4 | `film_segment` | Clustering (unsupervised) | Is this film a safe pick, hidden gem, crowd-pleaser or one to skip, and does picking by segment beat picking by Metascore alone? |
+| SQ4 | `film_segment` | Clustering (unsupervised) | Can film segments help identify which films are worth relaeasing based on their characteristics, ratings, reviews and box-office performance? (safe pick, hidden gem, crowd-pleaser or one to skip) |
